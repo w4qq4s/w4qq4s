@@ -76,13 +76,13 @@ Arcflow is a browser based diagramming tool for creating flow diagrams, system m
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/License-MIT-00ff9d?style=flat-square)
 
-**[mytoolset](https://github.com/w4qq4s/mytoolset)**
+**[My Toolset](https://github.com/w4qq4s/mytoolset)**
 
 An opinionated CLI toolkit for CTF, Hack The Box, and Linux lab workflows that helps you spin up a familiar machine fast with reproducible tooling and project scaffolding.
 It bundles workspace setup, notes and artifact management, recon wrappers, triage helpers, and optional HTB CLI integration into one streamlined local toolset.
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnubash&logoColor=white)
 
 
 ---
